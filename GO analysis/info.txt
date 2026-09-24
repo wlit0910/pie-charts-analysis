@@ -1,1 +1,47 @@
-0. pracujemy na plikach typu "3BLASTS_pie_new.csv"
+============= testy statystyczne, fisher R =============
+
+0. pracujemy na plikach wyjsciowych ze skryptu ./4_pie-groups_GENES.py
+typu "3BLASTS_pie_new.csv"
+
+1. skrypty R przeprowadzają klasyczne testy fishera
+jednak dotyczą one KATEGORII FUNKCJONALNYCH a nie osobnych GENÓW 
+(jak było wczesniej)
+
+KATEGORIE FUNKCJONALNE są spisane ze skryptów ./5_colab_pie_AGE60.py
+
+pod uwage są brane zliczenia kategorii przypadające na 
+unikalnego pacjenta
+
+nieoptymalny sposób
+
+=============== metascape ===============================
+
+0. pracujemy na plikach wyjsciowych ze skryptu ./4_pie-groups_GENES.py
+typu "3BLASTS_pie_new.csv"
+
+1. skrypty R "metascape_xxx_input_xxx" generują wsad do metascape.
+Dotyczą listy genów, które występują w zestawieniach typu "3BLASTS_pie_new.csv".
+
+2. są dwa sposoby (dwa typy plików wsadowych):
+--> kolumny "grupa1_unique", "grupa2_unique", "SHARED"
+	chodzi o unikalne geny dla grupy 1 i 2 oraz geny wspólne
+	taki plik stanowi wsad do metascape
+	output analiz jest ograniczony (małe wykresy)
+	TEN FORMAT STANOWI DOMYŚLNY OUTPUT SKRYPTÓW R "metascape_xxx_input_xxx"
+
+--> kolumny "grupa1_all", "grupa2_all" itd.
+	to są po prostu listy wszystkich genów, które występują w danej grupie
+	taki plik stanowi wsad do metascape
+	output analiz jest ok (odpowiednie wykresy)
+	TEN FORMAT TWORZYMY SAMODZIELNIE
+	do badanych grup w domyślnym outpucie ze skryptów R "metascape_xxx_input_xxx"
+	doklejamy wszystkie geny z kolumny SHARED tak aby się jej pozbyć
+	i zostawić tylko kolumny badanych grup. 	
+
+3. METASCAPE --> https://metascape.org/
+	3.1. zaznacz "Multiple Gene Lists"
+	3.2. wgraj plik .csv
+	3.3. "Express Analysis"
+
+4. output stanowi cały raport. trzeba go pobrac do .zip
+cały raport to "AnalysisReport.html"

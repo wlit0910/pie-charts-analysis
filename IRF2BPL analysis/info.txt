@@ -1,0 +1,11 @@
+0. kolejna analiza bazująca na zbiorach danych
+w układzie "3DRIVER_pie_new.csv".
+
+1. analiza dotyczy tylko pacjentow, ktorzy
+mają mutację w IRF2BPL.
+
+2. podział pacjentów wg grup driver
+
+3. na wykresach wykluczono cz.w. IRF2BPL
+oraz mutacji driver (JAK2, CALR, MPL)
+aby zobrazować inne geny współwystępujące
